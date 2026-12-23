@@ -47,7 +47,6 @@ const JSON_LD_SCHEMA = {
         name: 'Bulandshahr & Delhi NCR, India',
       },
       sameAs: [
-        'https://www.instagram.com/_aesthete__03',
         'https://www.sivontechnologies.com',
         'https://github.com/sivontechnologies',
         'https://www.linkedin.com/company/sivontechnologies',
@@ -220,14 +219,6 @@ export default function FounderPage() {
                   <p className="fp-closing-tagline">less noise. more signal.</p>
                   <div className="fp-closing-links">
                     <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-                    <span>·</span>
-                    <a
-                      href="https://www.instagram.com/_aesthete__03"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      @_aesthete__03
-                    </a>
                   </div>
                 </div>
                 <Link to="/#contact" className="fp-cta">
