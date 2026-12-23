@@ -152,21 +152,30 @@ export default function FounderPage() {
               <div className="fp-bio-col">
                 <div className="fp-bio">
                   <p>
-                    Tanmay Chaudhary is the Founder of Sivon Technologies, an independent
-                    software and systems studio focused on building durable digital
-                    infrastructure without the noise.
+                    Tanmay Chaudhary is the Founder of Sivon Technologies—a software studio
+                    built on a simple idea: good technology should just work, without the
+                    noise.
                   </p>
                   <p>
-                    His work spans production software systems, live payment flows powered
-                    by Razorpay, real-time consumer applications including VIVR, and
-                    custom commerce platforms engineered for speed and operational
-                    clarity.
+                    Based out of Bulandshahr and Delhi NCR, Tanmay started Sivon
+                    Technologies to build products from the ground up. Instead of chasing
+                    hype or bloated agency decks, the focus stays on things that actually
+                    matter in production—clean backend systems, reliable payment flows
+                    (like live Razorpay integrations), real-time apps including VIVR, and
+                    custom e-commerce platforms designed to convert.
                   </p>
                   <p>
-                    Operating out of Bulandshahr and Delhi NCR, Sivon Technologies pairs
-                    disciplined backend architecture with restrained, deliberate
-                    interfaces—shipping tools that work quietly and hold up under
-                    pressure.
+                    Every project at Sivon starts with solving a real problem, stripping
+                    away what isn&apos;t needed, and shipping something that holds up
+                    under real traffic. Whether it’s building a dating app from scratch,
+                    wiring up authentication and payment gateways, or creating a tailored
+                    digital storefront for a modern brand, the goal is always the same:
+                    fast execution, sharp design, and zero clutter.
+                  </p>
+                  <p>
+                    Today, Sivon Technologies continues to build, launch, and refine
+                    software for the next wave of digital products—quietly,
+                    consistently, and on its own terms.
                   </p>
                 </div>
 
