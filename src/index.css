@@ -1960,3 +1960,228 @@ button {
   background: conic-gradient(from 0deg, rgba(166, 218, 255, 0.26) 0deg, transparent 70deg, transparent 360deg);
   animation: spinSlow 3.5s linear infinite;
 }
+
+
+/* Ultra-Minimalist Monochrome Founder & Philosophy Page */
+.fp-page {
+  position: relative;
+  z-index: 2;
+  min-height: 100vh;
+  background-color: #09090b;
+  color: #f4f4f5;
+  padding: 132px 0 96px;
+}
+
+.fp-container {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.fp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #a1a1aa;
+  margin-bottom: 52px;
+  transition: color 0.2s ease;
+}
+
+.fp-back:hover {
+  color: #fafafa;
+}
+
+.fp-hero {
+  padding-bottom: 64px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.fp-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #71717a;
+  margin-bottom: 20px;
+}
+
+.fp-h1 {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(48px, 7.5vw, 84px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: #fafafa;
+  margin-bottom: 24px;
+}
+
+.fp-subtitle {
+  max-width: 640px;
+  font-size: clamp(16px, 2vw, 19px);
+  line-height: 1.65;
+  color: #a1a1aa;
+}
+
+.fp-split {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 56px;
+  padding: 72px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  align-items: start;
+}
+
+.fp-portrait-wrap {
+  margin: 0;
+}
+
+.fp-portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #111114;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.fp-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.08) brightness(0.92);
+  display: block;
+}
+
+.fp-portrait-vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 42%, transparent 45%, rgba(9, 9, 11, 0.72) 100%);
+  pointer-events: none;
+}
+
+.fp-caption {
+  margin-top: 14px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: #71717a;
+}
+
+.fp-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-top: 6px;
+}
+
+.fp-bio p {
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: #d4d4d8;
+}
+
+.fp-pillars-section {
+  padding: 72px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.fp-section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: #71717a;
+  margin-bottom: 32px;
+}
+
+.fp-pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.fp-pillar-card {
+  padding: 28px;
+  background: #111114;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  height: 100%;
+  transition: border-color 0.25s ease;
+}
+
+.fp-pillar-card:hover {
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.fp-pillar-num {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: #71717a;
+  margin-bottom: 18px;
+}
+
+.fp-pillar-card h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: #fafafa;
+  margin-bottom: 10px;
+}
+
+.fp-pillar-card p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #a1a1aa;
+}
+
+.fp-closing {
+  padding-top: 72px;
+}
+
+.fp-closing-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.fp-closing-tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(28px, 4vw, 40px);
+  color: #fafafa;
+}
+
+.fp-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 24px;
+  background: #fafafa;
+  color: #09090b;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #fafafa;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.fp-cta:hover {
+  background: transparent;
+  color: #fafafa;
+}
+
+@media (max-width: 860px) {
+  .fp-split {
+    grid-template-columns: 1fr;
+    gap: 36px;
+    padding: 52px 0;
+  }
+  .fp-portrait-wrap {
+    max-width: 340px;
+  }
+  .fp-pillars-grid {
+    grid-template-columns: 1fr;
+  }
+}

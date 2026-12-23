@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import {
   ArrowRight,
   Bell,
@@ -76,6 +77,16 @@ function SlackLike() {
 export default function HomePage() {
   const [openFaq, setOpenFaq] = useState(0);
   const [showAcadixModal, setShowAcadixModal] = useState(false);
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace('#', '');
+      setTimeout(() => {
+        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+      }, 80);
+    }
+  }, [location.hash]);
 
   return (
     <main>

@@ -30,6 +30,7 @@ export default function Footer() {
             <a href="#services" onClick={handleServices}>
               Services
             </a>
+            <Link to="/founder">Founder</Link>
             <Link to="/privacy">Privacy</Link>
             <Link to="/terms">Terms</Link>
           </div>
