@@ -650,7 +650,7 @@ export default function HomePage() {
               />
               <div>
                 <h3 className="founder-name">Tanmay Chaudhary</h3>
-                <div className="founder-role">Founder &amp; CEO, Sivon</div>
+                <div className="founder-role">Founder &amp; CEO</div>
                 <p className="founder-bio">
                   &ldquo;At Sivon, we believe privacy isn&apos;t a feature; it&apos;s a
                   fundamental right. We build our security as carefully as we build our
