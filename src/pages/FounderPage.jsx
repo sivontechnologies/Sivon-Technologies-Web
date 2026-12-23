@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowUpRight, Cpu, CreditCard, Layers, MapPin } from 'lucide-react';
 import Reveal from '../components/Reveal';
+import SeoHead from '../components/SeoHead';
 import SpotlightCard from '../components/SpotlightCard';
 import { ASSETS, CONTACT } from '../data/siteData';
 
@@ -100,6 +101,11 @@ export default function FounderPage() {
 
   return (
     <main className="fp-page">
+      <SeoHead
+        title="Tanmay Chaudhary — Founder, Sivon Technologies"
+        description="Tanmay Chaudhary is the Founder of Sivon Technologies, building software systems, live payment infrastructure, real-time apps like VIVR, and custom commerce platforms from Bulandshahr & Delhi NCR."
+        path="/founder"
+      />
       <div className="fp-grid-bg" aria-hidden="true" />
       <div className="fp-radial-glow" aria-hidden="true" />
 

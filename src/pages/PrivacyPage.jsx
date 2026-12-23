@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Lock, Mail, Phone, ShieldCheck } from 'lucide-react';
+import SeoHead from '../components/SeoHead';
 import SpotlightCard from '../components/SpotlightCard';
 import { CONTACT } from '../data/siteData';
 
@@ -23,6 +24,11 @@ export default function PrivacyPage() {
 
   return (
     <main className="legal-page">
+      <SeoHead
+        title="Privacy Policy | Sivon Technologies"
+        description="Learn how Sivon Technologies collects, uses, encrypts (AES-256), and protects your personal and institutional data across our software ecosystem."
+        path="/privacy"
+      />
       <div className="legal-shell">
         <Link to="/" className="legal-back">
           <ArrowLeft size={16} />

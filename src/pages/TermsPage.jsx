@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, FileText, Globe, Mail, Phone } from 'lucide-react';
+import SeoHead from '../components/SeoHead';
 import SpotlightCard from '../components/SpotlightCard';
 import { CONTACT } from '../data/siteData';
 
@@ -20,6 +21,11 @@ export default function TermsPage() {
 
   return (
     <main className="legal-page">
+      <SeoHead
+        title="Terms of Service | Sivon Technologies"
+        description="Read the Terms of Service governing your use of Sivon Technologies websites, software systems, and subscription platforms."
+        path="/terms"
+      />
       <div className="legal-shell">
         <Link to="/" className="legal-back">
           <ArrowLeft size={16} />

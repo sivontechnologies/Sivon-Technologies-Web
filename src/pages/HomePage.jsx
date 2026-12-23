@@ -29,6 +29,7 @@ import {
 } from 'lucide-react';
 import ParticleCanvas from '../components/ParticleCanvas';
 import Reveal from '../components/Reveal';
+import SeoHead from '../components/SeoHead';
 import SpotlightCard from '../components/SpotlightCard';
 import { SocialLinks } from '../components/SocialIcons';
 import {
@@ -90,6 +91,11 @@ export default function HomePage() {
 
   return (
     <main>
+      <SeoHead
+        title="Sivon Technologies | Automate Smarter. Grow Faster."
+        description="Sivon Technologies builds intelligent software systems, custom automation, Acadix Smart School Management, VIVR, and live commerce & payment platforms."
+        path="/"
+      />
       {/* HERO */}
       <section id="hero" className="hero">
         <video
