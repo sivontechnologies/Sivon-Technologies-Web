@@ -104,10 +104,8 @@ export default function HomePage() {
           </h1>
 
           <p className="hero-subtitle">
-            Engineered for speed.{' '}
-            <span className="serif-italic hero-subtitle-accent">
-              Designed for effortless scale.
-            </span>
+            Smart software,{' '}
+            <span className="serif-italic hero-subtitle-accent">simplified.</span>
           </p>
 
           <div className="hero-actions">
